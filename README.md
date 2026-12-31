@@ -63,7 +63,7 @@ INQUIRY_FROM_EMAIL=inquiry@your-verified-domain.com
 npm run dev:local
 ```
 
-- 화면: Vite 개발 서버 `5180` 포트(수정하면 바로 반영)
+- 화면: Vite 개발 서버 `5180` 포트(수정하면 화면에 바로 적용됨)
 - 문의 API: `wrangler dev`가 `127.0.0.1:8791`에서 실행되고 Vite가 `/api`를 넘겨줌
 - 맥북: http://localhost:5180
 - 폰(Tailscale 연결): http://taeyun-macbook-pro.tail66c147.ts.net:5180
@@ -87,7 +87,7 @@ npx wrangler secret put INQUIRY_FROM_EMAIL
 - `INQUIRY_TO_EMAILS`: `employee1@gmail.com` 또는 `employee1@gmail.com,employee2@gmail.com`
 - `INQUIRY_FROM_EMAIL`: Resend에서 인증한 주소
 
-비밀값은 GitHub 소스나 Cloudflare 환경 변수의 일반 텍스트 칸에 올리지 말고, 반드시 Secret으로 저장하세요.
+비밀값은 GitHub 소스나 Cloudflare 환경 변수의 일반 텍스트 필드에 저장하지 말고, 반드시 Secret으로 저장하세요.
 
 ## 4. 직접 배포
 

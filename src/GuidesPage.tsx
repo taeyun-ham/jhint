@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Breadcrumbs, QuoteBand, SiteLayout, usePageMeta } from './SiteChrome';
 
-// 목록 한 줄: 문자열 또는 [굵은 머리말, 설명]
+// 목록 항목: 문자열 또는 [굵은 머리말, 설명]
 type GuideListItem = string | readonly [string, string];
 type GuideSection = { heading: string; paragraphs?: readonly string[]; list?: readonly GuideListItem[]; after?: string };
 type Guide = { slug: string; title: string; intro: string; sections: readonly GuideSection[]; note?: string };
