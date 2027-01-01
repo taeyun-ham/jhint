@@ -6,4 +6,4 @@ style-check: on
 style-skip: decisions, adr, retro, CHANGELOG, journal, docs/requests/*
 # 그 저장소에서만 허용하는 낱말 — 실제 사진, 화면에 보이는 글(CTO #14102)
 style-allow: 사진, 글
-push-checks: python3 scripts/style-check repo
+push-checks: python3 scripts/style-check repo --원본확인
